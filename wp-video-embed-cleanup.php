@@ -1,7 +1,7 @@
 <?php
 /**
  * Plugin Name: WP Video Embed Cleanup
- * Plugin URI: https://github.com/yourusername/wp-video-embed-cleanup
+ * Plugin URI: https://github.com/dbrabyn/wp-video-embed-cleanup
  * Description: Scan and fix Vimeo and YouTube iframe embeds in your posts. Converts them to clean URLs on seperate lines for correct WordPress Classic Editor oEmbed.
  * Version: 1.0.0
  * Author: David Brabyn

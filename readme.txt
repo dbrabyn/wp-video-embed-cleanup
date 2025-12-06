@@ -34,7 +34,7 @@ Many users copy embed codes directly from Vimeo or YouTube, which includes ifram
 **How to use:**
 
 1. Install and activate the plugin
-2. Go to Tools → Video Embed Cleanup
+2. Go to Tools → WP Video Embed Cleanup
 3. Review the scan results and detected patterns
 4. Click "Details" on any post to preview the before/after diff
 5. Apply fixes individually or use "Fix All Posts" for bulk cleanup
@@ -46,7 +46,7 @@ Many users copy embed codes directly from Vimeo or YouTube, which includes ifram
 
 1. Upload the plugin files to `/wp-content/plugins/video-embed-cleanup/`
 2. Activate the plugin through the 'Plugins' screen in WordPress
-3. Go to Tools → Video Embed Cleanup to scan your posts
+3. Go to Tools → WP Video Embed Cleanup to scan your posts
 
 == Frequently Asked Questions ==
 
