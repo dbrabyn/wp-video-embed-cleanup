@@ -1,0 +1,21 @@
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE/Editor
+.idea/
+.vscode/
+*.sublime-project
+*.sublime-workspace
+Claude.md
+
+# Logs
+*.log
+
+# Build artifacts
+node_modules/
+vendor/
+.phpunit.result.cache
+
+# WordPress
+wp-config.php
